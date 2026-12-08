@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "visitor-count-reconcile"
+description = "Reconcile hourly museum attendance and report provenance per interval"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+
+[project.scripts]
+visitor-count-reconcile = "visitor_count_reconcile:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["visitor_count_reconcile"]

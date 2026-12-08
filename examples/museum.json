@@ -1,0 +1,14 @@
+{
+  "start": "2026-04-01T10:00Z",
+  "hours": 4,
+  "primary": [
+    {"hour": "2026-04-01T10:00Z", "reported_at": "2026-04-01T11:02Z", "visitors": 0},
+    {"hour": "2026-04-01T11:00Z", "reported_at": "2026-04-01T12:02Z", "visitors": null},
+    {"hour": "2026-04-01T12:00Z", "reported_at": "2026-04-01T13:02Z", "visitors": 18}
+  ],
+  "fallback": [
+    {"hour": "2026-04-01T10:00Z", "reported_at": "2026-04-01T11:14Z", "visitors": 4},
+    {"hour": "2026-04-01T11:00Z", "reported_at": "2026-04-01T12:14Z", "visitors": 12},
+    {"hour": "2026-04-01T12:00Z", "reported_at": "2026-04-01T13:14Z", "visitors": 17}
+  ]
+}
